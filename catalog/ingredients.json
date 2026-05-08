@@ -1,0 +1,2600 @@
+[
+  {
+    "id": "tomato",
+    "name_en": "Tomato",
+    "name_de": "Tomate",
+    "aliases_en": [
+      "tomatoes",
+      "cherry tomato",
+      "plum tomato"
+    ],
+    "aliases_de": [
+      "tomaten",
+      "cherrytomate",
+      "paradeiser"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Tomate",
+    "name_fr": "Tomate",
+    "name_it": "Pomodoro",
+    "name_pt": "Tomate",
+    "name_hi": "टमाटर",
+    "name_id": "Tomat"
+  },
+  {
+    "id": "onion",
+    "name_en": "Onion",
+    "name_de": "Zwiebel",
+    "aliases_en": [
+      "onions",
+      "red onion",
+      "shallot",
+      "shallots"
+    ],
+    "aliases_de": [
+      "zwiebeln",
+      "rote zwiebel",
+      "bölle",
+      "schalotte"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Cebolla",
+    "name_fr": "Oignon",
+    "name_it": "Cipolla",
+    "name_pt": "Cebola",
+    "name_hi": "प्याज",
+    "name_id": "Bawang Bombay"
+  },
+  {
+    "id": "garlic",
+    "name_en": "Garlic",
+    "name_de": "Knoblauch",
+    "aliases_en": [
+      "garlic clove",
+      "garlic cloves"
+    ],
+    "aliases_de": [
+      "knoblauchzehe",
+      "knoblauchzehen"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Ajo",
+    "name_fr": "Ail",
+    "name_it": "Aglio",
+    "name_pt": "Alho",
+    "name_hi": "लहसुन",
+    "name_id": "Bawang Putih"
+  },
+  {
+    "id": "carrot",
+    "name_en": "Carrot",
+    "name_de": "Karotte",
+    "aliases_en": [
+      "carrots"
+    ],
+    "aliases_de": [
+      "karotten",
+      "möhre",
+      "möhren",
+      "rüebli"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Zanahoria",
+    "name_fr": "Carotte",
+    "name_it": "Carota",
+    "name_pt": "Cenoura",
+    "name_hi": "गाजर",
+    "name_id": "Wortel"
+  },
+  {
+    "id": "potato",
+    "name_en": "Potato",
+    "name_de": "Kartoffel",
+    "aliases_en": [
+      "potatoes"
+    ],
+    "aliases_de": [
+      "kartoffeln",
+      "erdäpfel",
+      "härdöpfel"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Papa",
+    "name_fr": "Pomme de terre",
+    "name_it": "Patata",
+    "name_pt": "Batata",
+    "name_hi": "आलू",
+    "name_id": "Kentang"
+  },
+  {
+    "id": "bell_pepper",
+    "name_en": "Bell Pepper",
+    "name_de": "Paprika",
+    "aliases_en": [
+      "pepper",
+      "peppers",
+      "red pepper",
+      "green pepper"
+    ],
+    "aliases_de": [
+      "paprikaschote",
+      "peperoni"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Pimiento",
+    "name_fr": "Poivron",
+    "name_it": "Peperone",
+    "name_pt": "Pimento",
+    "name_hi": "शिमला मिर्च",
+    "name_id": "Paprika"
+  },
+  {
+    "id": "zucchini",
+    "name_en": "Zucchini",
+    "name_de": "Zucchini",
+    "aliases_en": [
+      "courgette",
+      "courgettes"
+    ],
+    "aliases_de": [
+      "zucchetti"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Calabacín",
+    "name_fr": "Courgette",
+    "name_it": "Zucchina",
+    "name_pt": "Curgete",
+    "name_hi": "तुरई",
+    "name_id": "Zukini"
+  },
+  {
+    "id": "cucumber",
+    "name_en": "Cucumber",
+    "name_de": "Gurke",
+    "aliases_en": [
+      "cucumbers"
+    ],
+    "aliases_de": [
+      "gurken",
+      "salatgurke"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Pepino",
+    "name_fr": "Concombre",
+    "name_it": "Cetriolo",
+    "name_pt": "Pepino",
+    "name_hi": "खीरा",
+    "name_id": "Timun"
+  },
+  {
+    "id": "lettuce",
+    "name_en": "Lettuce",
+    "name_de": "Salat",
+    "aliases_en": [
+      "green salad",
+      "leaf lettuce"
+    ],
+    "aliases_de": [
+      "kopfsalat",
+      "blattsalat",
+      "nüssli",
+      "nüsslisalat"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Lechuga",
+    "name_fr": "Laitue",
+    "name_it": "Lattuga",
+    "name_pt": "Alface",
+    "name_hi": "सलाद पत्ता",
+    "name_id": "Selada"
+  },
+  {
+    "id": "spinach",
+    "name_en": "Spinach",
+    "name_de": "Spinat",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Espinaca",
+    "name_fr": "Épinard",
+    "name_it": "Spinacio",
+    "name_pt": "Espinafre",
+    "name_hi": "पालक",
+    "name_id": "Bayam"
+  },
+  {
+    "id": "broccoli",
+    "name_en": "Broccoli",
+    "name_de": "Broccoli",
+    "aliases_en": [],
+    "aliases_de": [
+      "brokkoli"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Brócoli",
+    "name_fr": "Brocoli",
+    "name_it": "Broccolo",
+    "name_pt": "Bróculo",
+    "name_hi": "ब्रोकली",
+    "name_id": "Brokoli"
+  },
+  {
+    "id": "cauliflower",
+    "name_en": "Cauliflower",
+    "name_de": "Blumenkohl",
+    "aliases_en": [],
+    "aliases_de": [
+      "karfiol",
+      "blumenkohl"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Coliflor",
+    "name_fr": "Chou-fleur",
+    "name_it": "Cavolfiore",
+    "name_pt": "Couve-flor",
+    "name_hi": "फूलगोभी",
+    "name_id": "Kembang Kol"
+  },
+  {
+    "id": "mushroom",
+    "name_en": "Mushroom",
+    "name_de": "Pilz",
+    "aliases_en": [
+      "mushrooms",
+      "champignon"
+    ],
+    "aliases_de": [
+      "pilze",
+      "champignons"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Champiñón",
+    "name_fr": "Champignon",
+    "name_it": "Fungo",
+    "name_pt": "Cogumelo",
+    "name_hi": "मशरूम",
+    "name_id": "Jamur"
+  },
+  {
+    "id": "celery",
+    "name_en": "Celery",
+    "name_de": "Sellerie",
+    "aliases_en": [],
+    "aliases_de": [
+      "knollensellerie",
+      "staudensellerie"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Apio",
+    "name_fr": "Céleri",
+    "name_it": "Sedano",
+    "name_pt": "Aipo",
+    "name_hi": "अजवायन",
+    "name_id": "Seledri"
+  },
+  {
+    "id": "leek",
+    "name_en": "Leek",
+    "name_de": "Lauch",
+    "aliases_en": [
+      "leeks"
+    ],
+    "aliases_de": [
+      "poree",
+      "porree"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Puerro",
+    "name_fr": "Poireau",
+    "name_it": "Porro",
+    "name_pt": "Alho-francês",
+    "name_hi": "लीक",
+    "name_id": "Bawang Prei"
+  },
+  {
+    "id": "eggplant",
+    "name_en": "Eggplant",
+    "name_de": "Aubergine",
+    "aliases_en": [
+      "aubergine"
+    ],
+    "aliases_de": [
+      "melanzani"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Berenjena",
+    "name_fr": "Aubergine",
+    "name_it": "Melanzana",
+    "name_pt": "Beringela",
+    "name_hi": "बैंगन",
+    "name_id": "Terong"
+  },
+  {
+    "id": "green_beans",
+    "name_en": "Green Beans",
+    "name_de": "Bohnen",
+    "aliases_en": [
+      "beans",
+      "string beans"
+    ],
+    "aliases_de": [
+      "grüne bohnen",
+      "fisolen"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Ejotes",
+    "name_fr": "Haricots verts",
+    "name_it": "Fagiolino",
+    "name_pt": "Feijão verde",
+    "name_hi": "हरी फलियाँ",
+    "name_id": "Buncis"
+  },
+  {
+    "id": "peas",
+    "name_en": "Peas",
+    "name_de": "Erbsen",
+    "aliases_en": [
+      "green peas"
+    ],
+    "aliases_de": [],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Chícharos",
+    "name_fr": "Petits pois",
+    "name_it": "Pisello",
+    "name_pt": "Ervilha",
+    "name_hi": "मटर",
+    "name_id": "Kacang Polong"
+  },
+  {
+    "id": "corn",
+    "name_en": "Corn",
+    "name_de": "Mais",
+    "aliases_en": [
+      "sweet corn",
+      "maize"
+    ],
+    "aliases_de": [
+      "maiskolben",
+      "zuckermais"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Elote",
+    "name_fr": "Maïs",
+    "name_it": "Mais",
+    "name_pt": "Milho",
+    "name_hi": "मक्का",
+    "name_id": "Jagung"
+  },
+  {
+    "id": "cabbage",
+    "name_en": "Cabbage",
+    "name_de": "Kohl",
+    "aliases_en": [
+      "white cabbage",
+      "red cabbage"
+    ],
+    "aliases_de": [
+      "weisskohl",
+      "rotkohl",
+      "chabis"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Col",
+    "name_fr": "Chou",
+    "name_it": "Cavolo",
+    "name_pt": "Couve",
+    "name_hi": "पत्तागोभी",
+    "name_id": "Kubis"
+  },
+  {
+    "id": "lemon",
+    "name_en": "Lemon",
+    "name_de": "Zitrone",
+    "aliases_en": [
+      "lemons",
+      "lemon juice"
+    ],
+    "aliases_de": [
+      "zitronen",
+      "zitronensaft"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Limón",
+    "name_fr": "Citron",
+    "name_it": "Limone",
+    "name_pt": "Limão",
+    "name_hi": "नींबू",
+    "name_id": "Lemon"
+  },
+  {
+    "id": "lime",
+    "name_en": "Lime",
+    "name_de": "Limette",
+    "aliases_en": [
+      "limes"
+    ],
+    "aliases_de": [
+      "limetten"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Lima",
+    "name_fr": "Citron vert",
+    "name_it": "Lime",
+    "name_pt": "Lima",
+    "name_hi": "कागजी नींबू",
+    "name_id": "Jeruk Nipis"
+  },
+  {
+    "id": "apple",
+    "name_en": "Apple",
+    "name_de": "Apfel",
+    "aliases_en": [
+      "apples"
+    ],
+    "aliases_de": [
+      "äpfel",
+      "öpfel"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Manzana",
+    "name_fr": "Pomme",
+    "name_it": "Mela",
+    "name_pt": "Maçã",
+    "name_hi": "सेब",
+    "name_id": "Apel"
+  },
+  {
+    "id": "banana",
+    "name_en": "Banana",
+    "name_de": "Banane",
+    "aliases_en": [
+      "bananas"
+    ],
+    "aliases_de": [
+      "bananen"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Plátano",
+    "name_fr": "Banane",
+    "name_it": "Banana",
+    "name_pt": "Banana",
+    "name_hi": "केला",
+    "name_id": "Pisang"
+  },
+  {
+    "id": "orange",
+    "name_en": "Orange",
+    "name_de": "Orange",
+    "aliases_en": [
+      "oranges"
+    ],
+    "aliases_de": [
+      "orangen"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Naranja",
+    "name_fr": "Orange",
+    "name_it": "Arancia",
+    "name_pt": "Laranja",
+    "name_hi": "संतरा",
+    "name_id": "Jeruk"
+  },
+  {
+    "id": "strawberry",
+    "name_en": "Strawberry",
+    "name_de": "Erdbeere",
+    "aliases_en": [
+      "strawberries"
+    ],
+    "aliases_de": [
+      "erdbeeren"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Fresa",
+    "name_fr": "Fraise",
+    "name_it": "Fragola",
+    "name_pt": "Morango",
+    "name_hi": "स्ट्रॉबेरी",
+    "name_id": "Stroberi"
+  },
+  {
+    "id": "blueberry",
+    "name_en": "Blueberry",
+    "name_de": "Heidelbeere",
+    "aliases_en": [
+      "blueberries"
+    ],
+    "aliases_de": [
+      "heidelbeeren",
+      "blaubeeren"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Arándano",
+    "name_fr": "Myrtille",
+    "name_it": "Mirtillo",
+    "name_pt": "Mirtilo",
+    "name_hi": "ब्लूबेरी",
+    "name_id": "Bluberi"
+  },
+  {
+    "id": "avocado",
+    "name_en": "Avocado",
+    "name_de": "Avocado",
+    "aliases_en": [
+      "avocados"
+    ],
+    "aliases_de": [],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Aguacate",
+    "name_fr": "Avocat",
+    "name_it": "Avocado",
+    "name_pt": "Abacate",
+    "name_hi": "एवोकाडो",
+    "name_id": "Alpukat"
+  },
+  {
+    "id": "raspberry",
+    "name_en": "Raspberry",
+    "name_de": "Himbeere",
+    "aliases_en": [
+      "raspberries"
+    ],
+    "aliases_de": [
+      "himbeeren"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Frambuesa",
+    "name_fr": "Framboise",
+    "name_it": "Lampone",
+    "name_pt": "Framboesa",
+    "name_hi": "रसभरी",
+    "name_id": "Rasberi"
+  },
+  {
+    "id": "pear",
+    "name_en": "Pear",
+    "name_de": "Birne",
+    "aliases_en": [
+      "pears"
+    ],
+    "aliases_de": [
+      "birnen"
+    ],
+    "category": "fruit",
+    "common_allergen": null,
+    "name_es": "Pera",
+    "name_fr": "Poire",
+    "name_it": "Pera",
+    "name_pt": "Pera",
+    "name_hi": "नाशपाती",
+    "name_id": "Pir"
+  },
+  {
+    "id": "milk",
+    "name_en": "Milk",
+    "name_de": "Milch",
+    "aliases_en": [
+      "whole milk",
+      "skim milk"
+    ],
+    "aliases_de": [
+      "vollmilch",
+      "magermilch"
+    ],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Leche",
+    "name_fr": "Lait",
+    "name_it": "Latte",
+    "name_pt": "Leite",
+    "name_hi": "दूध",
+    "name_id": "Susu"
+  },
+  {
+    "id": "butter",
+    "name_en": "Butter",
+    "name_de": "Butter",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Mantequilla",
+    "name_fr": "Beurre",
+    "name_it": "Burro",
+    "name_pt": "Manteiga",
+    "name_hi": "मक्खन",
+    "name_id": "Mentega"
+  },
+  {
+    "id": "cream",
+    "name_en": "Cream",
+    "name_de": "Sahne",
+    "aliases_en": [
+      "heavy cream",
+      "whipping cream"
+    ],
+    "aliases_de": [
+      "rahm",
+      "schlagsahne",
+      "schlagrahm"
+    ],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Crema",
+    "name_fr": "Crème",
+    "name_it": "Panna",
+    "name_pt": "Natas",
+    "name_hi": "क्रीम",
+    "name_id": "Krim"
+  },
+  {
+    "id": "yogurt",
+    "name_en": "Yogurt",
+    "name_de": "Joghurt",
+    "aliases_en": [
+      "yoghurt",
+      "greek yogurt"
+    ],
+    "aliases_de": [
+      "naturjoghurt"
+    ],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Yogur",
+    "name_fr": "Yaourt",
+    "name_it": "Yogurt",
+    "name_pt": "Iogurte",
+    "name_hi": "दही",
+    "name_id": "Yogurt"
+  },
+  {
+    "id": "cheese",
+    "name_en": "Cheese",
+    "name_de": "Käse",
+    "aliases_en": [],
+    "aliases_de": [
+      "chäs"
+    ],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Queso",
+    "name_fr": "Fromage",
+    "name_it": "Formaggio",
+    "name_pt": "Queijo",
+    "name_hi": "पनीर",
+    "name_id": "Keju"
+  },
+  {
+    "id": "mozzarella",
+    "name_en": "Mozzarella",
+    "name_de": "Mozzarella",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Mozzarella",
+    "name_fr": "Mozzarella",
+    "name_it": "Mozzarella",
+    "name_pt": "Mozzarella",
+    "name_hi": "मोत्ज़ारेला",
+    "name_id": "Mozzarella"
+  },
+  {
+    "id": "parmesan",
+    "name_en": "Parmesan",
+    "name_de": "Parmesan",
+    "aliases_en": [
+      "parmigiano",
+      "grated parmesan"
+    ],
+    "aliases_de": [],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Parmesano",
+    "name_fr": "Parmesan",
+    "name_it": "Parmigiano",
+    "name_pt": "Parmesão",
+    "name_hi": "परमेसन",
+    "name_id": "Parmesan"
+  },
+  {
+    "id": "feta",
+    "name_en": "Feta",
+    "name_de": "Feta",
+    "aliases_en": [
+      "feta cheese"
+    ],
+    "aliases_de": [
+      "fetakäse"
+    ],
+    "category": "dairy",
+    "common_allergen": "lactose",
+    "name_es": "Feta",
+    "name_fr": "Feta",
+    "name_it": "Feta",
+    "name_pt": "Feta",
+    "name_hi": "फेटा",
+    "name_id": "Feta"
+  },
+  {
+    "id": "chicken",
+    "name_en": "Chicken",
+    "name_de": "Huhn",
+    "aliases_en": [
+      "chicken breast",
+      "chicken thigh",
+      "poultry"
+    ],
+    "aliases_de": [
+      "poulet",
+      "pouletbrust",
+      "hühnchen"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Pollo",
+    "name_fr": "Poulet",
+    "name_it": "Pollo",
+    "name_pt": "Frango",
+    "name_hi": "मुर्गी",
+    "name_id": "Ayam"
+  },
+  {
+    "id": "beef",
+    "name_en": "Beef",
+    "name_de": "Rindfleisch",
+    "aliases_en": [
+      "steak"
+    ],
+    "aliases_de": [
+      "rind"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Carne de res",
+    "name_fr": "Bœuf",
+    "name_it": "Manzo",
+    "name_pt": "Carne de vaca",
+    "name_hi": "गोमांस",
+    "name_id": "Daging Sapi"
+  },
+  {
+    "id": "ground_beef",
+    "name_en": "Ground Beef",
+    "name_de": "Rinderhackfleisch",
+    "aliases_en": [
+      "minced beef",
+      "hamburger"
+    ],
+    "aliases_de": [
+      "hackfleisch",
+      "gehacktes"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Carne molida",
+    "name_fr": "Bœuf haché",
+    "name_it": "Carne macinata",
+    "name_pt": "Carne picada",
+    "name_hi": "कीमा",
+    "name_id": "Daging Sapi Cincang"
+  },
+  {
+    "id": "pork",
+    "name_en": "Pork",
+    "name_de": "Schweinefleisch",
+    "aliases_en": [
+      "pork loin",
+      "pork shoulder"
+    ],
+    "aliases_de": [
+      "schwein",
+      "schweinefilet"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Cerdo",
+    "name_fr": "Porc",
+    "name_it": "Maiale",
+    "name_pt": "Carne de porco",
+    "name_hi": "सूअर का मांस",
+    "name_id": "Daging Babi"
+  },
+  {
+    "id": "bacon",
+    "name_en": "Bacon",
+    "name_de": "Speck",
+    "aliases_en": [],
+    "aliases_de": [
+      "frühstücksspeck"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Tocino",
+    "name_fr": "Bacon",
+    "name_it": "Pancetta",
+    "name_pt": "Bacon",
+    "name_hi": "बेकन",
+    "name_id": "Bacon"
+  },
+  {
+    "id": "ham",
+    "name_en": "Ham",
+    "name_de": "Schinken",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Jamón",
+    "name_fr": "Jambon",
+    "name_it": "Prosciutto",
+    "name_pt": "Presunto",
+    "name_hi": "हैम",
+    "name_id": "Ham"
+  },
+  {
+    "id": "sausage",
+    "name_en": "Sausage",
+    "name_de": "Wurst",
+    "aliases_en": [
+      "sausages"
+    ],
+    "aliases_de": [
+      "würstchen",
+      "cervelat",
+      "bratwurst"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Salchicha",
+    "name_fr": "Saucisse",
+    "name_it": "Salsiccia",
+    "name_pt": "Salsicha",
+    "name_hi": "सॉसेज",
+    "name_id": "Sosis"
+  },
+  {
+    "id": "turkey",
+    "name_en": "Turkey",
+    "name_de": "Truthahn",
+    "aliases_en": [
+      "turkey breast"
+    ],
+    "aliases_de": [
+      "pute",
+      "putenbrust"
+    ],
+    "category": "meat",
+    "common_allergen": null,
+    "name_es": "Pavo",
+    "name_fr": "Dinde",
+    "name_it": "Tacchino",
+    "name_pt": "Peru",
+    "name_hi": "टर्की",
+    "name_id": "Kalkun"
+  },
+  {
+    "id": "salmon",
+    "name_en": "Salmon",
+    "name_de": "Lachs",
+    "aliases_en": [
+      "salmon fillet"
+    ],
+    "aliases_de": [
+      "lachsfilet"
+    ],
+    "category": "fish",
+    "common_allergen": "fish",
+    "name_es": "Salmón",
+    "name_fr": "Saumon",
+    "name_it": "Salmone",
+    "name_pt": "Salmão",
+    "name_hi": "सैल्मन",
+    "name_id": "Salmon"
+  },
+  {
+    "id": "tuna",
+    "name_en": "Tuna",
+    "name_de": "Thunfisch",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "fish",
+    "common_allergen": "fish",
+    "name_es": "Atún",
+    "name_fr": "Thon",
+    "name_it": "Tonno",
+    "name_pt": "Atum",
+    "name_hi": "टूना",
+    "name_id": "Tuna"
+  },
+  {
+    "id": "cod",
+    "name_en": "Cod",
+    "name_de": "Kabeljau",
+    "aliases_en": [],
+    "aliases_de": [
+      "dorsch"
+    ],
+    "category": "fish",
+    "common_allergen": "fish",
+    "name_es": "Bacalao",
+    "name_fr": "Cabillaud",
+    "name_it": "Merluzzo",
+    "name_pt": "Bacalhau",
+    "name_hi": "कॉड",
+    "name_id": "Ikan Kod"
+  },
+  {
+    "id": "shrimp",
+    "name_en": "Shrimp",
+    "name_de": "Garnele",
+    "aliases_en": [
+      "prawn",
+      "prawns"
+    ],
+    "aliases_de": [
+      "garnelen",
+      "crevetten"
+    ],
+    "category": "fish",
+    "common_allergen": "shellfish",
+    "name_es": "Camarón",
+    "name_fr": "Crevette",
+    "name_it": "Gambero",
+    "name_pt": "Camarão",
+    "name_hi": "झींगा",
+    "name_id": "Udang"
+  },
+  {
+    "id": "mussels",
+    "name_en": "Mussels",
+    "name_de": "Muscheln",
+    "aliases_en": [],
+    "aliases_de": [
+      "miesmuscheln"
+    ],
+    "category": "fish",
+    "common_allergen": "shellfish",
+    "name_es": "Mejillón",
+    "name_fr": "Moule",
+    "name_it": "Cozza",
+    "name_pt": "Mexilhão",
+    "name_hi": "शंबुक",
+    "name_id": "Kerang"
+  },
+  {
+    "id": "anchovy",
+    "name_en": "Anchovy",
+    "name_de": "Sardelle",
+    "aliases_en": [
+      "anchovies"
+    ],
+    "aliases_de": [
+      "sardellen"
+    ],
+    "category": "fish",
+    "common_allergen": "fish",
+    "name_es": "Anchoa",
+    "name_fr": "Anchois",
+    "name_it": "Acciuga",
+    "name_pt": "Anchova",
+    "name_hi": "एंकोवी",
+    "name_id": "Ikan Teri"
+  },
+  {
+    "id": "rice",
+    "name_en": "Rice",
+    "name_de": "Reis",
+    "aliases_en": [
+      "basmati rice",
+      "jasmine rice"
+    ],
+    "aliases_de": [],
+    "category": "grain",
+    "common_allergen": null,
+    "name_es": "Arroz",
+    "name_fr": "Riz",
+    "name_it": "Riso",
+    "name_pt": "Arroz",
+    "name_hi": "चावल",
+    "name_id": "Nasi"
+  },
+  {
+    "id": "pasta",
+    "name_en": "Pasta",
+    "name_de": "Nudeln",
+    "aliases_en": [
+      "spaghetti",
+      "penne",
+      "fusilli"
+    ],
+    "aliases_de": [
+      "teigwaren",
+      "spaghetti"
+    ],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Pasta",
+    "name_fr": "Pâtes",
+    "name_it": "Pasta",
+    "name_pt": "Massa",
+    "name_hi": "पास्ता",
+    "name_id": "Pasta"
+  },
+  {
+    "id": "bread",
+    "name_en": "Bread",
+    "name_de": "Brot",
+    "aliases_en": [
+      "sourdough",
+      "toast"
+    ],
+    "aliases_de": [
+      "sauerteigbrot",
+      "toastbrot"
+    ],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Pan",
+    "name_fr": "Pain",
+    "name_it": "Pane",
+    "name_pt": "Pão",
+    "name_hi": "रोटी",
+    "name_id": "Roti"
+  },
+  {
+    "id": "flour",
+    "name_en": "Flour",
+    "name_de": "Mehl",
+    "aliases_en": [
+      "all-purpose flour",
+      "wheat flour"
+    ],
+    "aliases_de": [
+      "weizenmehl"
+    ],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Harina",
+    "name_fr": "Farine",
+    "name_it": "Farina",
+    "name_pt": "Farinha",
+    "name_hi": "आटा",
+    "name_id": "Tepung"
+  },
+  {
+    "id": "bulgur",
+    "name_en": "Bulgur",
+    "name_de": "Bulgur",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Bulgur",
+    "name_fr": "Boulgour",
+    "name_it": "Bulgur",
+    "name_pt": "Bulgur",
+    "name_hi": "बुलगुर",
+    "name_id": "Bulgur"
+  },
+  {
+    "id": "oats",
+    "name_en": "Oats",
+    "name_de": "Haferflocken",
+    "aliases_en": [
+      "rolled oats",
+      "oatmeal"
+    ],
+    "aliases_de": [
+      "hafer"
+    ],
+    "category": "grain",
+    "common_allergen": null,
+    "name_es": "Avena",
+    "name_fr": "Flocons d'avoine",
+    "name_it": "Fiocchi d'avena",
+    "name_pt": "Aveia",
+    "name_hi": "जई",
+    "name_id": "Oat"
+  },
+  {
+    "id": "quinoa",
+    "name_en": "Quinoa",
+    "name_de": "Quinoa",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "grain",
+    "common_allergen": null,
+    "name_es": "Quinoa",
+    "name_fr": "Quinoa",
+    "name_it": "Quinoa",
+    "name_pt": "Quinoa",
+    "name_hi": "क्विनोआ",
+    "name_id": "Quinoa"
+  },
+  {
+    "id": "couscous",
+    "name_en": "Couscous",
+    "name_de": "Couscous",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Cuscús",
+    "name_fr": "Couscous",
+    "name_it": "Cuscus",
+    "name_pt": "Cuscuz",
+    "name_hi": "कूसकूस",
+    "name_id": "Couscous"
+  },
+  {
+    "id": "noodles",
+    "name_en": "Noodles",
+    "name_de": "Nudeln",
+    "aliases_en": [
+      "egg noodles",
+      "rice noodles"
+    ],
+    "aliases_de": [
+      "eiernudeln"
+    ],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Fideos",
+    "name_fr": "Nouilles",
+    "name_it": "Tagliatelle",
+    "name_pt": "Macarrão",
+    "name_hi": "नूडल्स",
+    "name_id": "Mie"
+  },
+  {
+    "id": "tortilla",
+    "name_en": "Tortilla",
+    "name_de": "Tortilla",
+    "aliases_en": [
+      "flour tortilla",
+      "wrap"
+    ],
+    "aliases_de": [
+      "wrap"
+    ],
+    "category": "grain",
+    "common_allergen": "gluten",
+    "name_es": "Tortilla",
+    "name_fr": "Tortilla",
+    "name_it": "Tortilla",
+    "name_pt": "Tortilha",
+    "name_hi": "टॉर्टिला",
+    "name_id": "Tortilla"
+  },
+  {
+    "id": "chickpea",
+    "name_en": "Chickpea",
+    "name_de": "Kichererbse",
+    "aliases_en": [
+      "chickpeas",
+      "garbanzo"
+    ],
+    "aliases_de": [
+      "kichererbsen"
+    ],
+    "category": "legume",
+    "common_allergen": null,
+    "name_es": "Garbanzo",
+    "name_fr": "Pois chiche",
+    "name_it": "Cece",
+    "name_pt": "Grão-de-bico",
+    "name_hi": "छोले",
+    "name_id": "Kacang Arab"
+  },
+  {
+    "id": "lentil",
+    "name_en": "Lentil",
+    "name_de": "Linse",
+    "aliases_en": [
+      "lentils",
+      "red lentils",
+      "green lentils"
+    ],
+    "aliases_de": [
+      "linsen",
+      "rote linsen"
+    ],
+    "category": "legume",
+    "common_allergen": null,
+    "name_es": "Lenteja",
+    "name_fr": "Lentille",
+    "name_it": "Lenticchia",
+    "name_pt": "Lentilha",
+    "name_hi": "दाल",
+    "name_id": "Kacang Lentil"
+  },
+  {
+    "id": "black_bean",
+    "name_en": "Black Bean",
+    "name_de": "Schwarze Bohne",
+    "aliases_en": [
+      "black beans"
+    ],
+    "aliases_de": [
+      "schwarze bohnen"
+    ],
+    "category": "legume",
+    "common_allergen": null,
+    "name_es": "Frijol negro",
+    "name_fr": "Haricot noir",
+    "name_it": "Fagiolo nero",
+    "name_pt": "Feijão preto",
+    "name_hi": "काला राजमा",
+    "name_id": "Kacang Hitam"
+  },
+  {
+    "id": "kidney_bean",
+    "name_en": "Kidney Bean",
+    "name_de": "Kidneybohne",
+    "aliases_en": [
+      "kidney beans"
+    ],
+    "aliases_de": [
+      "kidneybohnen"
+    ],
+    "category": "legume",
+    "common_allergen": null,
+    "name_es": "Frijol rojo",
+    "name_fr": "Haricot rouge",
+    "name_it": "Fagiolo kidney",
+    "name_pt": "Feijão vermelho",
+    "name_hi": "राजमा",
+    "name_id": "Kacang Merah"
+  },
+  {
+    "id": "white_bean",
+    "name_en": "White Bean",
+    "name_de": "Weisse Bohne",
+    "aliases_en": [
+      "white beans",
+      "cannellini"
+    ],
+    "aliases_de": [
+      "weisse bohnen"
+    ],
+    "category": "legume",
+    "common_allergen": null,
+    "name_es": "Frijol blanco",
+    "name_fr": "Haricot blanc",
+    "name_it": "Fagiolo bianco",
+    "name_pt": "Feijão branco",
+    "name_hi": "सफेद राजमा",
+    "name_id": "Kacang Putih"
+  },
+  {
+    "id": "soybean",
+    "name_en": "Soybean",
+    "name_de": "Sojabohne",
+    "aliases_en": [
+      "soy",
+      "edamame"
+    ],
+    "aliases_de": [
+      "soja",
+      "sojabohnen"
+    ],
+    "category": "legume",
+    "common_allergen": "soy",
+    "name_es": "Soya",
+    "name_fr": "Soja",
+    "name_it": "Soia",
+    "name_pt": "Soja",
+    "name_hi": "सोयाबीन",
+    "name_id": "Kedelai"
+  },
+  {
+    "id": "salt",
+    "name_en": "Salt",
+    "name_de": "Salz",
+    "aliases_en": [
+      "sea salt",
+      "table salt"
+    ],
+    "aliases_de": [
+      "kochsalz",
+      "meersalz"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Sal",
+    "name_fr": "Sel",
+    "name_it": "Sale",
+    "name_pt": "Sal",
+    "name_hi": "नमक",
+    "name_id": "Garam"
+  },
+  {
+    "id": "pepper",
+    "name_en": "Pepper",
+    "name_de": "Pfeffer",
+    "aliases_en": [
+      "black pepper"
+    ],
+    "aliases_de": [
+      "schwarzer pfeffer"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Pimienta",
+    "name_fr": "Poivre",
+    "name_it": "Pepe",
+    "name_pt": "Pimenta",
+    "name_hi": "काली मिर्च",
+    "name_id": "Lada"
+  },
+  {
+    "id": "chili",
+    "name_en": "Chili",
+    "name_de": "Chili",
+    "aliases_en": [
+      "chilli",
+      "chili flakes",
+      "red chilli flakes"
+    ],
+    "aliases_de": [
+      "chiliflocken",
+      "peperoncino"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Chile",
+    "name_fr": "Piment",
+    "name_it": "Peperoncino",
+    "name_pt": "Piri-piri",
+    "name_hi": "मिर्च",
+    "name_id": "Cabai"
+  },
+  {
+    "id": "paprika",
+    "name_en": "Paprika",
+    "name_de": "Paprika",
+    "aliases_en": [
+      "sweet paprika",
+      "smoked paprika"
+    ],
+    "aliases_de": [
+      "paprikapulver"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Pimentón",
+    "name_fr": "Paprika",
+    "name_it": "Paprica",
+    "name_pt": "Páprica",
+    "name_hi": "पेपरिका",
+    "name_id": "Paprika Bubuk"
+  },
+  {
+    "id": "cumin",
+    "name_en": "Cumin",
+    "name_de": "Kreuzkümmel",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Comino",
+    "name_fr": "Cumin",
+    "name_it": "Cumino",
+    "name_pt": "Cominhos",
+    "name_hi": "जीरा",
+    "name_id": "Jintan"
+  },
+  {
+    "id": "oregano",
+    "name_en": "Oregano",
+    "name_de": "Oregano",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Orégano",
+    "name_fr": "Origan",
+    "name_it": "Origano",
+    "name_pt": "Orégão",
+    "name_hi": "अजवायन की पत्ती",
+    "name_id": "Oregano"
+  },
+  {
+    "id": "basil",
+    "name_en": "Basil",
+    "name_de": "Basilikum",
+    "aliases_en": [
+      "fresh basil"
+    ],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Albahaca",
+    "name_fr": "Basilic",
+    "name_it": "Basilico",
+    "name_pt": "Manjericão",
+    "name_hi": "तुलसी",
+    "name_id": "Kemangi"
+  },
+  {
+    "id": "thyme",
+    "name_en": "Thyme",
+    "name_de": "Thymian",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Tomillo",
+    "name_fr": "Thym",
+    "name_it": "Timo",
+    "name_pt": "Tomilho",
+    "name_hi": "अजवायन",
+    "name_id": "Timi"
+  },
+  {
+    "id": "cinnamon",
+    "name_en": "Cinnamon",
+    "name_de": "Zimt",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Canela",
+    "name_fr": "Cannelle",
+    "name_it": "Cannella",
+    "name_pt": "Canela",
+    "name_hi": "दालचीनी",
+    "name_id": "Kayu Manis"
+  },
+  {
+    "id": "curry",
+    "name_en": "Curry Powder",
+    "name_de": "Currypulver",
+    "aliases_en": [
+      "curry",
+      "yellow curry"
+    ],
+    "aliases_de": [
+      "curry"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Curry en polvo",
+    "name_fr": "Curry en poudre",
+    "name_it": "Curry in polvere",
+    "name_pt": "Caril em pó",
+    "name_hi": "करी पाउडर",
+    "name_id": "Bubuk Kari"
+  },
+  {
+    "id": "olive_oil",
+    "name_en": "Olive Oil",
+    "name_de": "Olivenöl",
+    "aliases_en": [
+      "extra virgin olive oil"
+    ],
+    "aliases_de": [],
+    "category": "oil",
+    "common_allergen": null,
+    "name_es": "Aceite de oliva",
+    "name_fr": "Huile d'olive",
+    "name_it": "Olio d'oliva",
+    "name_pt": "Azeite",
+    "name_hi": "जैतून का तेल",
+    "name_id": "Minyak Zaitun"
+  },
+  {
+    "id": "sunflower_oil",
+    "name_en": "Sunflower Oil",
+    "name_de": "Sonnenblumenöl",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "oil",
+    "common_allergen": null,
+    "name_es": "Aceite de girasol",
+    "name_fr": "Huile de tournesol",
+    "name_it": "Olio di girasole",
+    "name_pt": "Óleo de girassol",
+    "name_hi": "सूरजमुखी तेल",
+    "name_id": "Minyak Bunga Matahari"
+  },
+  {
+    "id": "rapeseed_oil",
+    "name_en": "Rapeseed Oil",
+    "name_de": "Rapsöl",
+    "aliases_en": [
+      "canola oil"
+    ],
+    "aliases_de": [],
+    "category": "oil",
+    "common_allergen": null,
+    "name_es": "Aceite de colza",
+    "name_fr": "Huile de colza",
+    "name_it": "Olio di colza",
+    "name_pt": "Óleo de colza",
+    "name_hi": "सरसों का तेल",
+    "name_id": "Minyak Canola"
+  },
+  {
+    "id": "sesame_oil",
+    "name_en": "Sesame Oil",
+    "name_de": "Sesamöl",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "oil",
+    "common_allergen": null,
+    "name_es": "Aceite de sésamo",
+    "name_fr": "Huile de sésame",
+    "name_it": "Olio di sesamo",
+    "name_pt": "Óleo de sésamo",
+    "name_hi": "तिल का तेल",
+    "name_id": "Minyak Wijen"
+  },
+  {
+    "id": "soy_sauce",
+    "name_en": "Soy Sauce",
+    "name_de": "Sojasauce",
+    "aliases_en": [],
+    "aliases_de": [
+      "sojasosse"
+    ],
+    "category": "condiment",
+    "common_allergen": "soy",
+    "name_es": "Salsa de soya",
+    "name_fr": "Sauce soja",
+    "name_it": "Salsa di soia",
+    "name_pt": "Molho de soja",
+    "name_hi": "सोया सॉस",
+    "name_id": "Kecap Asin"
+  },
+  {
+    "id": "ketchup",
+    "name_en": "Ketchup",
+    "name_de": "Ketchup",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Cátsup",
+    "name_fr": "Ketchup",
+    "name_it": "Ketchup",
+    "name_pt": "Ketchup",
+    "name_hi": "केचप",
+    "name_id": "Saus Tomat"
+  },
+  {
+    "id": "mayonnaise",
+    "name_en": "Mayonnaise",
+    "name_de": "Mayonnaise",
+    "aliases_en": [
+      "mayo"
+    ],
+    "aliases_de": [
+      "mayo"
+    ],
+    "category": "condiment",
+    "common_allergen": "eggs",
+    "name_es": "Mayonesa",
+    "name_fr": "Mayonnaise",
+    "name_it": "Maionese",
+    "name_pt": "Maionese",
+    "name_hi": "मेयोनेज़",
+    "name_id": "Mayones"
+  },
+  {
+    "id": "mustard",
+    "name_en": "Mustard",
+    "name_de": "Senf",
+    "aliases_en": [
+      "dijon mustard"
+    ],
+    "aliases_de": [
+      "dijon-senf"
+    ],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Mostaza",
+    "name_fr": "Moutarde",
+    "name_it": "Senape",
+    "name_pt": "Mostarda",
+    "name_hi": "सरसों",
+    "name_id": "Mustard"
+  },
+  {
+    "id": "vinegar",
+    "name_en": "Vinegar",
+    "name_de": "Essig",
+    "aliases_en": [
+      "white vinegar",
+      "balsamic vinegar"
+    ],
+    "aliases_de": [
+      "weissweinessig",
+      "balsamico"
+    ],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Vinagre",
+    "name_fr": "Vinaigre",
+    "name_it": "Aceto",
+    "name_pt": "Vinagre",
+    "name_hi": "सिरका",
+    "name_id": "Cuka"
+  },
+  {
+    "id": "honey",
+    "name_en": "Honey",
+    "name_de": "Honig",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Miel",
+    "name_fr": "Miel",
+    "name_it": "Miele",
+    "name_pt": "Mel",
+    "name_hi": "शहद",
+    "name_id": "Madu"
+  },
+  {
+    "id": "cracker",
+    "name_en": "Cracker",
+    "name_de": "Cracker",
+    "aliases_en": [
+      "crackers"
+    ],
+    "aliases_de": [],
+    "category": "baked",
+    "common_allergen": "gluten",
+    "name_es": "Galleta salada",
+    "name_fr": "Craquelin",
+    "name_it": "Cracker",
+    "name_pt": "Bolacha salgada",
+    "name_hi": "क्रैकर",
+    "name_id": "Kraker"
+  },
+  {
+    "id": "pita",
+    "name_en": "Pita",
+    "name_de": "Pita",
+    "aliases_en": [
+      "pita bread"
+    ],
+    "aliases_de": [
+      "pitabrot"
+    ],
+    "category": "baked",
+    "common_allergen": "gluten",
+    "name_es": "Pan pita",
+    "name_fr": "Pain pita",
+    "name_it": "Pane pita",
+    "name_pt": "Pão pita",
+    "name_hi": "पिटा ब्रेड",
+    "name_id": "Roti Pita"
+  },
+  {
+    "id": "biscuit",
+    "name_en": "Biscuit",
+    "name_de": "Keks",
+    "aliases_en": [
+      "biscuits",
+      "cookies"
+    ],
+    "aliases_de": [
+      "kekse",
+      "guetzli"
+    ],
+    "category": "baked",
+    "common_allergen": "gluten",
+    "name_es": "Galleta",
+    "name_fr": "Biscuit",
+    "name_it": "Biscotto",
+    "name_pt": "Biscoito",
+    "name_hi": "बिस्किट",
+    "name_id": "Biskuit"
+  },
+  {
+    "id": "breadcrumb",
+    "name_en": "Breadcrumb",
+    "name_de": "Paniermehl",
+    "aliases_en": [
+      "breadcrumbs",
+      "panko"
+    ],
+    "aliases_de": [
+      "paniermehl",
+      "semmelbrösel"
+    ],
+    "category": "baked",
+    "common_allergen": "gluten",
+    "name_es": "Pan rallado",
+    "name_fr": "Chapelure",
+    "name_it": "Pangrattato",
+    "name_pt": "Pão ralado",
+    "name_hi": "ब्रेडक्रम्ब",
+    "name_id": "Tepung Roti"
+  },
+  {
+    "id": "egg",
+    "name_en": "Egg",
+    "name_de": "Ei",
+    "aliases_en": [
+      "eggs",
+      "egg yolk",
+      "egg white"
+    ],
+    "aliases_de": [
+      "eier",
+      "eigelb",
+      "eiweiss"
+    ],
+    "category": "other",
+    "common_allergen": "eggs",
+    "name_es": "Huevo",
+    "name_fr": "Œuf",
+    "name_it": "Uovo",
+    "name_pt": "Ovo",
+    "name_hi": "अंडा",
+    "name_id": "Telur"
+  },
+  {
+    "id": "walnut",
+    "name_en": "Walnut",
+    "name_de": "Walnuss",
+    "aliases_en": [
+      "walnuts"
+    ],
+    "aliases_de": [
+      "walnüsse",
+      "baumnuss",
+      "baumnüsse"
+    ],
+    "category": "other",
+    "common_allergen": "tree_nuts",
+    "name_es": "Nuez",
+    "name_fr": "Noix",
+    "name_it": "Noce",
+    "name_pt": "Noz",
+    "name_hi": "अखरोट",
+    "name_id": "Kenari"
+  },
+  {
+    "id": "almond",
+    "name_en": "Almond",
+    "name_de": "Mandel",
+    "aliases_en": [
+      "almonds"
+    ],
+    "aliases_de": [
+      "mandeln"
+    ],
+    "category": "other",
+    "common_allergen": "tree_nuts",
+    "name_es": "Almendra",
+    "name_fr": "Amande",
+    "name_it": "Mandorla",
+    "name_pt": "Amêndoa",
+    "name_hi": "बादाम",
+    "name_id": "Almon"
+  },
+  {
+    "id": "peanut",
+    "name_en": "Peanut",
+    "name_de": "Erdnuss",
+    "aliases_en": [
+      "peanuts"
+    ],
+    "aliases_de": [
+      "erdnüsse"
+    ],
+    "category": "other",
+    "common_allergen": "peanuts",
+    "name_es": "Maní",
+    "name_fr": "Cacahuète",
+    "name_it": "Arachide",
+    "name_pt": "Amendoim",
+    "name_hi": "मूंगफली",
+    "name_id": "Kacang Tanah"
+  },
+  {
+    "id": "tofu",
+    "name_en": "Tofu",
+    "name_de": "Tofu",
+    "aliases_en": [
+      "silken tofu",
+      "firm tofu"
+    ],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": "soy",
+    "name_es": "Tofu",
+    "name_fr": "Tofu",
+    "name_it": "Tofu",
+    "name_pt": "Tofu",
+    "name_hi": "टोफू",
+    "name_id": "Tahu"
+  },
+  {
+    "id": "hazelnut",
+    "name_en": "Hazelnut",
+    "name_de": "Haselnuss",
+    "aliases_en": [
+      "hazelnuts"
+    ],
+    "aliases_de": [
+      "haselnüsse"
+    ],
+    "category": "other",
+    "common_allergen": "tree_nuts",
+    "name_es": "Avellana",
+    "name_fr": "Noisette",
+    "name_it": "Nocciola",
+    "name_pt": "Avelã",
+    "name_hi": "हेज़लनट",
+    "name_id": "Hazelnut"
+  },
+  {
+    "id": "cashew",
+    "name_en": "Cashew",
+    "name_de": "Cashew",
+    "aliases_en": [
+      "cashews"
+    ],
+    "aliases_de": [
+      "cashewkerne"
+    ],
+    "category": "other",
+    "common_allergen": "tree_nuts",
+    "name_es": "Anacardo",
+    "name_fr": "Cajou",
+    "name_it": "Anacardio",
+    "name_pt": "Cajú",
+    "name_hi": "काजू",
+    "name_id": "Kacang Mete"
+  },
+  {
+    "id": "chocolate",
+    "name_en": "Chocolate",
+    "name_de": "Schokolade",
+    "aliases_en": [
+      "dark chocolate",
+      "milk chocolate"
+    ],
+    "aliases_de": [
+      "schoggi",
+      "dunkle schokolade"
+    ],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Chocolate",
+    "name_fr": "Chocolat",
+    "name_it": "Cioccolato",
+    "name_pt": "Chocolate",
+    "name_hi": "चॉकलेट",
+    "name_id": "Cokelat"
+  },
+  {
+    "id": "sugar",
+    "name_en": "Sugar",
+    "name_de": "Zucker",
+    "aliases_en": [
+      "white sugar",
+      "brown sugar"
+    ],
+    "aliases_de": [
+      "weisszucker",
+      "brauner zucker"
+    ],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Azúcar",
+    "name_fr": "Sucre",
+    "name_it": "Zucchero",
+    "name_pt": "Açúcar",
+    "name_hi": "चीनी",
+    "name_id": "Gula"
+  },
+  {
+    "id": "water",
+    "name_en": "Water",
+    "name_de": "Wasser",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Agua",
+    "name_fr": "Eau",
+    "name_it": "Acqua",
+    "name_pt": "Água",
+    "name_hi": "पानी",
+    "name_id": "Air"
+  },
+  {
+    "id": "asparagus",
+    "name_en": "Asparagus",
+    "name_de": "Spargel",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Espárrago",
+    "name_fr": "Asperge",
+    "name_it": "Asparago",
+    "name_pt": "Espargo",
+    "name_hi": "शतावरी",
+    "name_id": "Asparagus"
+  },
+  {
+    "id": "bean_sprouts",
+    "name_en": "Bean Sprouts",
+    "name_de": "Sojasprossen",
+    "aliases_en": [
+      "sprouts"
+    ],
+    "aliases_de": [
+      "mungbohnensprossen"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Brotes de soya",
+    "name_fr": "Germes de soja",
+    "name_it": "Germogli di soia",
+    "name_pt": "Rebentos de soja",
+    "name_hi": "अंकुरित फलियाँ",
+    "name_id": "Tauge"
+  },
+  {
+    "id": "olives",
+    "name_en": "Olives",
+    "name_de": "Oliven",
+    "aliases_en": [
+      "kalamata olives",
+      "black olives",
+      "green olives"
+    ],
+    "aliases_de": [
+      "kalamata-oliven",
+      "schwarze oliven",
+      "grüne oliven"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Aceitunas",
+    "name_fr": "Olives",
+    "name_it": "Olive",
+    "name_pt": "Azeitonas",
+    "name_hi": "जैतून",
+    "name_id": "Zaitun"
+  },
+  {
+    "id": "sweet_potato",
+    "name_en": "Sweet Potato",
+    "name_de": "Süsskartoffel",
+    "aliases_en": [
+      "sweet potatoes"
+    ],
+    "aliases_de": [
+      "süsskartoffeln",
+      "süßkartoffel",
+      "süßkartoffeln"
+    ],
+    "category": "vegetable",
+    "common_allergen": null,
+    "name_es": "Camote",
+    "name_fr": "Patate douce",
+    "name_it": "Patata dolce",
+    "name_pt": "Batata-doce",
+    "name_hi": "शकरकंद",
+    "name_id": "Ubi Jalar"
+  },
+  {
+    "id": "coconut_flakes",
+    "name_en": "Coconut Flakes",
+    "name_de": "Kokosflocken",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Coco rallado",
+    "name_fr": "Noix de coco râpée",
+    "name_it": "Cocco in scaglie",
+    "name_pt": "Coco ralado",
+    "name_hi": "नारियल के टुकड़े",
+    "name_id": "Serutan Kelapa"
+  },
+  {
+    "id": "coconut_milk",
+    "name_en": "Coconut Milk",
+    "name_de": "Kokosmilch",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Leche de coco",
+    "name_fr": "Lait de coco",
+    "name_it": "Latte di cocco",
+    "name_pt": "Leite de coco",
+    "name_hi": "नारियल का दूध",
+    "name_id": "Santan"
+  },
+  {
+    "id": "chia_seeds",
+    "name_en": "Chia Seeds",
+    "name_de": "Chiasamen",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Semillas de chía",
+    "name_fr": "Graines de chia",
+    "name_it": "Semi di chia",
+    "name_pt": "Sementes de chia",
+    "name_hi": "चिया के बीज",
+    "name_id": "Biji Chia"
+  },
+  {
+    "id": "sesame_seeds",
+    "name_en": "Sesame Seeds",
+    "name_de": "Sesamsamen",
+    "aliases_en": [
+      "sesame"
+    ],
+    "aliases_de": [
+      "sesam"
+    ],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Semillas de sésamo",
+    "name_fr": "Graines de sésame",
+    "name_it": "Semi di sesamo",
+    "name_pt": "Sementes de sésamo",
+    "name_hi": "तिल",
+    "name_id": "Biji Wijen"
+  },
+  {
+    "id": "pine_nuts",
+    "name_en": "Pine Nuts",
+    "name_de": "Pinienkerne",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": "tree_nuts",
+    "name_es": "Piñones",
+    "name_fr": "Pignon de pin",
+    "name_it": "Pinolo",
+    "name_pt": "Pinhão",
+    "name_hi": "चिलगोज़ा",
+    "name_id": "Kacang Pinus"
+  },
+  {
+    "id": "bay_leaf",
+    "name_en": "Bay Leaf",
+    "name_de": "Lorbeerblatt",
+    "aliases_en": [
+      "bay leaves"
+    ],
+    "aliases_de": [
+      "lorbeerblätter"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Hoja de laurel",
+    "name_fr": "Feuille de laurier",
+    "name_it": "Foglia di alloro",
+    "name_pt": "Folha de louro",
+    "name_hi": "तेज पत्ता",
+    "name_id": "Daun Salam"
+  },
+  {
+    "id": "coriander",
+    "name_en": "Coriander",
+    "name_de": "Koriander",
+    "aliases_en": [
+      "fresh coriander",
+      "cilantro"
+    ],
+    "aliases_de": [
+      "frischer koriander"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Cilantro",
+    "name_fr": "Coriandre",
+    "name_it": "Coriandolo",
+    "name_pt": "Coentro",
+    "name_hi": "धनिया",
+    "name_id": "Ketumbar"
+  },
+  {
+    "id": "dill",
+    "name_en": "Dill",
+    "name_de": "Dill",
+    "aliases_en": [
+      "fresh dill"
+    ],
+    "aliases_de": [
+      "frischer dill"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Eneldo",
+    "name_fr": "Aneth",
+    "name_it": "Aneto",
+    "name_pt": "Endro",
+    "name_hi": "सोआ",
+    "name_id": "Adas"
+  },
+  {
+    "id": "garam_masala",
+    "name_en": "Garam Masala",
+    "name_de": "Garam Masala",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Garam masala",
+    "name_fr": "Garam masala",
+    "name_it": "Garam masala",
+    "name_pt": "Garam masala",
+    "name_hi": "गरम मसाला",
+    "name_id": "Garam Masala"
+  },
+  {
+    "id": "ginger",
+    "name_en": "Ginger",
+    "name_de": "Ingwer",
+    "aliases_en": [
+      "fresh ginger",
+      "ginger grated"
+    ],
+    "aliases_de": [
+      "frischer ingwer",
+      "ingwer gerieben"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Jengibre",
+    "name_fr": "Gingembre",
+    "name_it": "Zenzero",
+    "name_pt": "Gengibre",
+    "name_hi": "अदरक",
+    "name_id": "Jahe"
+  },
+  {
+    "id": "mint",
+    "name_en": "Mint",
+    "name_de": "Minze",
+    "aliases_en": [
+      "mint leaves"
+    ],
+    "aliases_de": [
+      "minzblätter"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Menta",
+    "name_fr": "Menthe",
+    "name_it": "Menta",
+    "name_pt": "Hortelã",
+    "name_hi": "पुदीना",
+    "name_id": "Mint"
+  },
+  {
+    "id": "parsley",
+    "name_en": "Parsley",
+    "name_de": "Petersilie",
+    "aliases_en": [
+      "fresh parsley"
+    ],
+    "aliases_de": [
+      "frische petersilie"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Perejil",
+    "name_fr": "Persil",
+    "name_it": "Prezzemolo",
+    "name_pt": "Salsa",
+    "name_hi": "अजमोद",
+    "name_id": "Peterseli"
+  },
+  {
+    "id": "rosemary",
+    "name_en": "Rosemary",
+    "name_de": "Rosmarin",
+    "aliases_en": [
+      "fresh rosemary"
+    ],
+    "aliases_de": [
+      "frischer rosmarin"
+    ],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Romero",
+    "name_fr": "Romarin",
+    "name_it": "Rosmarino",
+    "name_pt": "Alecrim",
+    "name_hi": "रोज़मेरी",
+    "name_id": "Rosemari"
+  },
+  {
+    "id": "turmeric",
+    "name_en": "Turmeric",
+    "name_de": "Kurkuma",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "spice",
+    "common_allergen": null,
+    "name_es": "Cúrcuma",
+    "name_fr": "Curcuma",
+    "name_it": "Curcuma",
+    "name_pt": "Açafrão-da-terra",
+    "name_hi": "हल्दी",
+    "name_id": "Kunyit"
+  },
+  {
+    "id": "fish_sauce",
+    "name_en": "Fish Sauce",
+    "name_de": "Fischsauce",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": "fish",
+    "name_es": "Salsa de pescado",
+    "name_fr": "Sauce poisson",
+    "name_it": "Salsa di pesce",
+    "name_pt": "Molho de peixe",
+    "name_hi": "मछली की चटनी",
+    "name_id": "Kecap Ikan"
+  },
+  {
+    "id": "hot_sauce",
+    "name_en": "Hot Sauce",
+    "name_de": "Scharfe Sauce",
+    "aliases_en": [],
+    "aliases_de": [
+      "scharfe soße"
+    ],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Salsa picante",
+    "name_fr": "Sauce piquante",
+    "name_it": "Salsa piccante",
+    "name_pt": "Molho picante",
+    "name_hi": "तीखी चटनी",
+    "name_id": "Saus Pedas"
+  },
+  {
+    "id": "miso_paste",
+    "name_en": "Miso Paste",
+    "name_de": "Misopaste",
+    "aliases_en": [
+      "miso"
+    ],
+    "aliases_de": [
+      "miso"
+    ],
+    "category": "condiment",
+    "common_allergen": "soy",
+    "name_es": "Pasta de miso",
+    "name_fr": "Pâte de miso",
+    "name_it": "Pasta di miso",
+    "name_pt": "Pasta de miso",
+    "name_hi": "मिसो पेस्ट",
+    "name_id": "Pasta Miso"
+  },
+  {
+    "id": "tahini",
+    "name_en": "Tahini",
+    "name_de": "Tahini",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Tahini",
+    "name_fr": "Tahini",
+    "name_it": "Tahini",
+    "name_pt": "Tahini",
+    "name_hi": "ताहिनी",
+    "name_id": "Tahini"
+  },
+  {
+    "id": "tamarind_paste",
+    "name_en": "Tamarind Paste",
+    "name_de": "Tamarindenmark",
+    "aliases_en": [
+      "tamarind"
+    ],
+    "aliases_de": [
+      "tamarinde"
+    ],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Pasta de tamarindo",
+    "name_fr": "Pâte de tamarin",
+    "name_it": "Pasta di tamarindo",
+    "name_pt": "Pasta de tamarindo",
+    "name_hi": "इमली का पेस्ट",
+    "name_id": "Pasta Asam Jawa"
+  },
+  {
+    "id": "tikka_masala_paste",
+    "name_en": "Tikka Masala Paste",
+    "name_de": "Tikka-Masala-Paste",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Pasta tikka masala",
+    "name_fr": "Pâte tikka masala",
+    "name_it": "Pasta tikka masala",
+    "name_pt": "Pasta tikka masala",
+    "name_hi": "टिक्का मसाला पेस्ट",
+    "name_id": "Pasta Tikka Masala"
+  },
+  {
+    "id": "tomato_paste",
+    "name_en": "Tomato Paste",
+    "name_de": "Tomatenmark",
+    "aliases_en": [
+      "tomato purée"
+    ],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": null,
+    "name_es": "Concentrado de tomate",
+    "name_fr": "Concentré de tomate",
+    "name_it": "Concentrato di pomodoro",
+    "name_pt": "Concentrado de tomate",
+    "name_hi": "टमाटर का पेस्ट",
+    "name_id": "Pasta Tomat"
+  },
+  {
+    "id": "bechamel_sauce",
+    "name_en": "Béchamel Sauce",
+    "name_de": "Béchamelsauce",
+    "aliases_en": [
+      "bechamel"
+    ],
+    "aliases_de": [
+      "bechamel"
+    ],
+    "category": "condiment",
+    "common_allergen": "lactose",
+    "name_es": "Salsa bechamel",
+    "name_fr": "Sauce béchamel",
+    "name_it": "Salsa besciamella",
+    "name_pt": "Molho bechamel",
+    "name_hi": "बेशामेल सॉस",
+    "name_id": "Saus Bechamel"
+  },
+  {
+    "id": "caesar_dressing",
+    "name_en": "Caesar Dressing",
+    "name_de": "Caesar-Dressing",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "condiment",
+    "common_allergen": "fish",
+    "name_es": "Aderezo César",
+    "name_fr": "Sauce César",
+    "name_it": "Salsa Caesar",
+    "name_pt": "Molho Caesar",
+    "name_hi": "सीज़र ड्रेसिंग",
+    "name_id": "Saus Caesar"
+  },
+  {
+    "id": "beef_stock",
+    "name_en": "Beef Stock",
+    "name_de": "Rinderbrühe",
+    "aliases_en": [
+      "beef broth"
+    ],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Caldo de res",
+    "name_fr": "Bouillon de bœuf",
+    "name_it": "Brodo di manzo",
+    "name_pt": "Caldo de carne",
+    "name_hi": "गोमांस शोरबा",
+    "name_id": "Kaldu Sapi"
+  },
+  {
+    "id": "chicken_stock",
+    "name_en": "Chicken Stock",
+    "name_de": "Hühnerbrühe",
+    "aliases_en": [
+      "chicken broth"
+    ],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Caldo de pollo",
+    "name_fr": "Bouillon de poulet",
+    "name_it": "Brodo di pollo",
+    "name_pt": "Caldo de galinha",
+    "name_hi": "मुर्गी का शोरबा",
+    "name_id": "Kaldu Ayam"
+  },
+  {
+    "id": "vegetable_stock",
+    "name_en": "Vegetable Stock",
+    "name_de": "Gemüsebrühe",
+    "aliases_en": [
+      "vegetable broth"
+    ],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Caldo de verduras",
+    "name_fr": "Bouillon de légumes",
+    "name_it": "Brodo vegetale",
+    "name_pt": "Caldo de legumes",
+    "name_hi": "सब्जी का शोरबा",
+    "name_id": "Kaldu Sayuran"
+  },
+  {
+    "id": "baking_powder",
+    "name_en": "Baking Powder",
+    "name_de": "Backpulver",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Polvo de hornear",
+    "name_fr": "Levure chimique",
+    "name_it": "Lievito in polvere",
+    "name_pt": "Fermento em pó",
+    "name_hi": "बेकिंग पाउडर",
+    "name_id": "Baking Powder"
+  },
+  {
+    "id": "granola",
+    "name_en": "Granola",
+    "name_de": "Granola",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "baked",
+    "common_allergen": null,
+    "name_es": "Granola",
+    "name_fr": "Granola",
+    "name_it": "Granola",
+    "name_pt": "Granola",
+    "name_hi": "ग्रेनोला",
+    "name_id": "Granola"
+  },
+  {
+    "id": "cornstarch",
+    "name_en": "Cornstarch",
+    "name_de": "Stärke",
+    "aliases_en": [
+      "corn starch",
+      "cornflour"
+    ],
+    "aliases_de": [
+      "speisestärke",
+      "maisstärke"
+    ],
+    "category": "grain",
+    "common_allergen": null,
+    "name_es": "Maicena",
+    "name_fr": "Fécule de maïs",
+    "name_it": "Amido di mais",
+    "name_pt": "Amido de milho",
+    "name_hi": "कॉर्नस्टार्च",
+    "name_id": "Tepung Maizena"
+  },
+  {
+    "id": "nori",
+    "name_en": "Nori",
+    "name_de": "Nori",
+    "aliases_en": [
+      "nori sheet",
+      "seaweed"
+    ],
+    "aliases_de": [
+      "nori-blatt"
+    ],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Nori",
+    "name_fr": "Nori",
+    "name_it": "Nori",
+    "name_pt": "Nori",
+    "name_hi": "नोरी",
+    "name_id": "Nori"
+  },
+  {
+    "id": "red_wine",
+    "name_en": "Red Wine",
+    "name_de": "Rotwein",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Vino tinto",
+    "name_fr": "Vin rouge",
+    "name_it": "Vino rosso",
+    "name_pt": "Vinho tinto",
+    "name_hi": "लाल शराब",
+    "name_id": "Anggur Merah"
+  },
+  {
+    "id": "white_wine",
+    "name_en": "White Wine",
+    "name_de": "Weisswein",
+    "aliases_en": [],
+    "aliases_de": [
+      "weißwein"
+    ],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Vino blanco",
+    "name_fr": "Vin blanc",
+    "name_it": "Vino bianco",
+    "name_pt": "Vinho branco",
+    "name_hi": "सफेद शराब",
+    "name_id": "Anggur Putih"
+  },
+  {
+    "id": "vanilla_extract",
+    "name_en": "Vanilla Extract",
+    "name_de": "Vanilleextrakt",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Extracto de vainilla",
+    "name_fr": "Extrait de vanille",
+    "name_it": "Estratto di vaniglia",
+    "name_pt": "Extracto de baunilha",
+    "name_hi": "वनीला एक्सट्रैक्ट",
+    "name_id": "Ekstrak Vanila"
+  },
+  {
+    "id": "maple_syrup",
+    "name_en": "Maple Syrup",
+    "name_de": "Ahornsirup",
+    "aliases_en": [],
+    "aliases_de": [],
+    "category": "other",
+    "common_allergen": null,
+    "name_es": "Jarabe de arce",
+    "name_fr": "Sirop d'érable",
+    "name_it": "Sciroppo d'acero",
+    "name_pt": "Xarope de ácer",
+    "name_hi": "मेपल सिरप",
+    "name_id": "Sirup Maple"
+  }
+]
